@@ -362,6 +362,69 @@
    "price": 105.37,
    "dollars": 10,
    "shares": 0.09490367277213628
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMSF",
+   "name": "AMERISAFE, Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 17.97,
+   "dollars": 10,
+   "shares": 0.5564830272676684
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "WB",
+   "name": "Weibo Corporation",
+   "screen": "beaten-down-bargains",
+   "price": 5.0,
+   "dollars": 10,
+   "shares": 2.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "FINV",
+   "name": "FinVolution Group",
+   "screen": "beaten-down-bargains",
+   "price": 2.55,
+   "dollars": 10,
+   "shares": 3.9215686274509807
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Limited",
+   "screen": "beaten-down-bargains",
+   "price": 88.24,
+   "dollars": 10,
+   "shares": 0.11332728921124208
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MOMO",
+   "name": "Hello Group Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 4.08,
+   "dollars": 10,
+   "shares": 2.450980392156863
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "VIPS",
+   "name": "Vipshop Holdings Limited",
+   "screen": "beaten-down-bargains",
+   "price": 12.68,
+   "dollars": 10,
+   "shares": 0.7886435331230284
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "LOPE",
+   "name": "Grand Canyon Education, Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 110.82,
+   "dollars": 10,
+   "shares": 0.09023641941887746
   }
  ],
  "bench_buys": [
@@ -399,6 +462,13 @@
    "price": 739.05,
    "dollars": 80,
    "shares": 0.1082470757342202
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "SPY",
+   "price": 738.86,
+   "dollars": 70,
+   "shares": 0.09474054812522129
   }
  ],
  "history": [
@@ -431,109 +501,115 @@
    "invested": 400,
    "value": 406.86,
    "bench_value": 407.33
+  },
+  {
+   "date": "2026-12-02",
+   "invested": 470,
+   "value": 468.86,
+   "bench_value": 477.22
   }
  ],
  "holdings": [
   {
-   "ticker": "FINV",
-   "name": "FinVolution Group",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 54.12,
-   "first_bought": "2026-11-23",
-   "price": 2.8,
-   "gain_pct": 8.2
-  },
-  {
    "ticker": "BABA",
    "name": "Alibaba Group Holding Limited",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 51.05,
+   "buys": 6,
+   "invested": 60.0,
+   "value": 60.87,
    "first_bought": "2026-11-23",
-   "price": 88.55,
-   "gain_pct": 2.1
-  },
-  {
-   "ticker": "MOMO",
-   "name": "Hello Group Inc.",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 50.46,
-   "first_bought": "2026-11-23",
-   "price": 4.29,
-   "gain_pct": 0.9
+   "price": 88.24,
+   "gain_pct": 1.5
   },
   {
    "ticker": "LOPE",
    "name": "Grand Canyon Education, Inc.",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 49.66,
+   "buys": 6,
+   "invested": 60.0,
+   "value": 59.58,
    "first_bought": "2026-11-23",
-   "price": 111.0,
+   "price": 110.82,
    "gain_pct": -0.7
   },
   {
    "ticker": "VIPS",
    "name": "Vipshop Holdings Limited",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 49.64,
+   "buys": 6,
+   "invested": 60.0,
+   "value": 59.53,
    "first_bought": "2026-11-23",
-   "price": 12.71,
-   "gain_pct": -0.7
+   "price": 12.68,
+   "gain_pct": -0.8
   },
   {
-   "ticker": "WB",
-   "name": "Weibo Corporation",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 49.22,
+   "ticker": "FINV",
+   "name": "FinVolution Group",
+   "buys": 6,
+   "invested": 60.0,
+   "value": 59.29,
    "first_bought": "2026-11-23",
-   "price": 5.05,
-   "gain_pct": -1.6
+   "price": 2.55,
+   "gain_pct": -1.2
   },
   {
    "ticker": "AMSF",
    "name": "AMERISAFE, Inc.",
-   "buys": 5,
-   "invested": 50.0,
-   "value": 49.15,
+   "buys": 6,
+   "invested": 60.0,
+   "value": 58.82,
    "first_bought": "2026-11-23",
-   "price": 18.09,
-   "gain_pct": -1.7
+   "price": 17.97,
+   "gain_pct": -2.0
+  },
+  {
+   "ticker": "WB",
+   "name": "Weibo Corporation",
+   "buys": 6,
+   "invested": 60.0,
+   "value": 58.73,
+   "first_bought": "2026-11-23",
+   "price": 5.0,
+   "gain_pct": -2.1
+  },
+  {
+   "ticker": "MOMO",
+   "name": "Hello Group Inc.",
+   "buys": 6,
+   "invested": 60.0,
+   "value": 57.99,
+   "first_bought": "2026-11-23",
+   "price": 4.08,
+   "gain_pct": -3.4
   },
   {
    "ticker": "JEF",
    "name": "Jefferies Financial Group Inc.",
    "buys": 2,
    "invested": 20.0,
-   "value": 20.87,
+   "value": 20.83,
    "first_bought": "2026-11-25",
-   "price": 42.55,
-   "gain_pct": 4.3
+   "price": 42.46,
+   "gain_pct": 4.1
   },
   {
    "ticker": "NTES",
    "name": "NetEase, Inc.",
    "buys": 2,
    "invested": 20.0,
-   "value": 20.49,
+   "value": 20.43,
    "first_bought": "2026-11-24",
-   "price": 105.37,
-   "gain_pct": 2.5
+   "price": 105.03,
+   "gain_pct": 2.1
   },
   {
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
    "buys": 1,
    "invested": 10.0,
-   "value": 12.2,
+   "value": 12.79,
    "first_bought": "2026-11-24",
-   "price": 312.41,
-   "gain_pct": 22.0
+   "price": 327.63,
+   "gain_pct": 27.9
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

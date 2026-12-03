@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-03",
+  "screens": {
+    "beaten-down-bargains": [
+      {
+        "ticker": "AMSF",
+        "name": "AMERISAFE, Inc.",
+        "sector": "Financial Services",
+        "industry": "Insurance - Specialty",
+        "price": 17.97,
+        "price_52w_ago": 37.04,
+        "drop_pct": 51.5,
+        "pe": 8.4,
+        "market_cap": 333038368,
+        "cash": 98365000.0,
+        "debt": 0.0,
+        "profitable_years": 10,
+        "years_checked": 10
+      },
+      {
+        "ticker": "WB",
+        "name": "Weibo Corporation",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "price": 5.0,
+        "price_52w_ago": 9.72,
+        "drop_pct": 48.5,
+        "pe": 10.4,
+        "market_cap": 1228362880,
+        "cash": 2308965120.0,
+        "debt": 1869380992.0,
+        "profitable_years": 10,
+        "years_checked": 10
+      },
+      {
+        "ticker": "FINV",
+        "name": "FinVolution Group",
+        "sector": "Financial Services",
+        "industry": "Credit Services",
+        "price": 2.55,
+        "price_52w_ago": 4.64,
+        "drop_pct": 45.0,
+        "pe": 3.0,
+        "market_cap": 602039680,
+        "cash": 1257616317.0150375,
+        "debt": 237344031.84456825,
+        "profitable_years": 9,
+        "years_checked": 10
+      },
+      {
+        "ticker": "BABA",
+        "name": "Alibaba Group Holding Limited",
+        "sector": "Consumer Cyclical",
+        "industry": "Internet Retail",
+        "price": 88.24,
+        "price_52w_ago": 159.66,
+        "drop_pct": 44.7,
+        "pe": 13.1,
+        "market_cap": 219518615552,
+        "cash": 64266100468.16162,
+        "debt": 40193894868.673096,
+        "profitable_years": 10,
+        "years_checked": 10
+      },
+      {
+        "ticker": "MOMO",
+        "name": "Hello Group Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "price": 4.08,
+        "price_52w_ago": 6.69,
+        "drop_pct": 39.0,
+        "pe": 4.2,
+        "market_cap": 586033536,
+        "cash": 1277388929.3756104,
+        "debt": 10252858.546301723,
+        "profitable_years": 9,
+        "years_checked": 10
+      },
+      {
+        "ticker": "VIPS",
+        "name": "Vipshop Holdings Limited",
+        "sector": "Consumer Cyclical",
+        "industry": "Internet Retail",
+        "price": 12.68,
+        "price_52w_ago": 19.48,
+        "drop_pct": 34.9,
+        "pe": 4.3,
+        "market_cap": 5883520000,
+        "cash": 4013939736.397705,
+        "debt": 1149446992.383957,
+        "profitable_years": 10,
+        "years_checked": 10
+      },
+      {
+        "ticker": "LOPE",
+        "name": "Grand Canyon Education, Inc.",
+        "sector": "Consumer Defensive",
+        "industry": "Education & Training Services",
+        "price": 110.82,
+        "price_52w_ago": 156.65,
+        "drop_pct": 29.3,
+        "pe": 11.8,
+        "market_cap": 2827075328,
+        "cash": 162142000.0,
+        "debt": 114011000.0,
+        "profitable_years": 10,
+        "years_checked": 10
+      }
+    ]
+  },
+  "info": {
+    "beaten-down-bargains": {
+      "title": "Beaten-down bargains",
+      "why": "Solid, cheap, cash-rich companies that bad news knocked down 25%+ in a year.",
+      "rules": [
+        "P/E between 0 and 15 (real profits, cheap price)",
+        "At least 10 years of SEC filings",
+        "Profitable in at least 8 of the last 10 years, including 2020",
+        "More cash than debt",
+        "Price down at least 25% from 52 weeks ago",
+        "Company worth at least $300.0M"
+      ],
+      "find_prompt": "Act like Warren Buffett looking for bargains. Find 5 US stocks that:\n1. Have a P/E ratio under 15 and real, steady profits\n2. Have been in business at least 10 years and stayed profitable through hard times like 2008 and 2020\n3. Have more cash than debt\n4. Have dropped at least 25% in the past 52 weeks\n\nFor each one, tell me: why the price dropped (the bad news), whether that problem looks temporary or permanent, what the company does that's hard for competitors to copy (its \"moat\"), and the biggest risk of buying it. Use current data and tell me the date of your numbers. Then tell me which one Buffett would most likely buy and why, in plain words a teenager would understand.",
+      "picks_prompt": "Act like Warren Buffett. These stocks passed my screen today (low P/E, 10 years of mostly steady profits, plenty of cash, down 25%+ in a year): {TICKERS}. For each one, look up current news and tell me: why the price dropped, whether that problem looks temporary or permanent, the company's moat, and the biggest risk. Then tell me which one Buffett would most likely buy and why, in plain words a teenager would understand. Tell me the date of your numbers."
+    }
+  }
+}
