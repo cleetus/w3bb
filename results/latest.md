@@ -1,21 +1,23 @@
-# w3bb — What Would Warren Buffett Buy? (Mon Dec 07, 2026)
+# w3bb — What Would Warren Buffett Buy? (Tue Dec 08, 2026)
 
 _A shortlist to research, not financial advice. Prices are the last market close._
 
-## Beaten-down bargains — 8 picks
+## Beaten-down bargains — 10 picks
 
 Solid, cheap, cash-rich companies that bad news knocked down 25%+ in a year.
 
 | # | Stock | Down 1 yr | P/E | Value | Cash | Debt | Profitable yrs | Sector |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **AMSF** AMERISAFE, Inc. | -49.8% | 8.3 | $328.8M | $98.4M | $0 | 10/10 | Financial Services |
-| 2 | **WB** Weibo Corporation | -49.2% | 10.2 | $1.2B | $2.3B | $1.9B | 10/10 | Communication Services |
-| 3 | **BABA** Alibaba Group Holding Limited | -45.3% | 12.7 | $212.6B | $64.1B | $40.1B | 10/10 | Consumer Cyclical |
-| 4 | **MOMO** Hello Group Inc. | -40.9% | 4.1 | $564.5M | $1.3B | $10.2M | 9/10 | Communication Services |
-| 5 | **FINV** FinVolution Group | -38.0% | 3.4 | $689.4M | $1.3B | $236.8M | 9/10 | Financial Services |
-| 6 | **VIPS** Vipshop Holdings Limited | -36.9% | 4.1 | $5.6B | $4.0B | $1.1B | 10/10 | Consumer Cyclical |
-| 7 | **LOPE** Grand Canyon Education, Inc. | -27.6% | 12.1 | $2.9B | $162.1M | $114.0M | 10/10 | Consumer Defensive |
-| 8 | **JEF** Jefferies Financial Group Inc. | -25.0% | 11.4 | $9.8B | $64.3B | $41.1B | 10/10 | Financial Services |
+| 1 | **AMSF** AMERISAFE, Inc. | -49.6% | 8.2 | $325.1M | $98.4M | $0 | 10/10 | Financial Services |
+| 2 | **WB** Weibo Corporation | -49.5% | 10.2 | $1.2B | $2.3B | $1.9B | 10/10 | Communication Services |
+| 3 | **BABA** Alibaba Group Holding Limited | -44.9% | 12.8 | $215.2B | $64.1B | $40.1B | 10/10 | Consumer Cyclical |
+| 4 | **MOMO** Hello Group Inc. | -43.5% | 4.1 | $536.2M | $1.3B | $69.0M | 9/10 | Communication Services |
+| 5 | **FINV** FinVolution Group | -39.6% | 3.4 | $698.8M | $1.3B | $236.9M | 9/10 | Financial Services |
+| 6 | **VIPS** Vipshop Holdings Limited | -37.5% | 4.1 | $5.6B | $4.0B | $1.1B | 10/10 | Consumer Cyclical |
+| 7 | **PIPR** Piper Sandler Companies | -29.8% | 14.1 | $4.2B | $1.1B | $179.5M | 8/10 | Financial Services |
+| 8 | **LOPE** Grand Canyon Education, Inc. | -28.4% | 11.7 | $2.8B | $162.1M | $114.0M | 10/10 | Consumer Defensive |
+| 9 | **NVDA** NVIDIA Corporation | -28.0% | 14.1 | $3.2T | $97.7B | $38.1B | 10/10 | Technology |
+| 10 | **JEF** Jefferies Financial Group Inc. | -27.0% | 11.1 | $9.6B | $64.3B | $41.1B | 10/10 | Financial Services |
 
 **Paste into Claude to dig in:**
 
