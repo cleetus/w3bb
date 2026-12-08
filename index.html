@@ -96,6 +96,7 @@ footer a { color: inherit; }
     <label>Day <select id="day" aria-label="Choose a day"></select></label>
   </header>
   <section id="pf" class="viz" hidden></section>
+  <section id="pf2" class="viz" hidden></section>
   <main id="out" class="wrap" style="gap:40px"><p class="meta">Loading today's picks…</p></main>
   <footer>
     A shortlist to research, not financial advice. Data: SEC filings and Yahoo Finance; prices are the last market close.
@@ -203,14 +204,21 @@ function wireChart(box, hist) {
   svg.querySelector("#hit").addEventListener("pointerleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); });
 }
 
-async function showPortfolio() {
-  let pf; try { pf = await getJSON("results/portfolio.json"); } catch { return; }
+const PORTFOLIOS = {
+  pf: { file: "results/portfolio.json", title: "Pretend portfolio", tag: (pf) => `$${pf.dollars_per_pick} per pick, every day`,
+    blurb: (pf, days) => `What if you put $${pf.dollars_per_pick} into every pick each trading day since ${nice(pf.start)}? ${days} buying day${days === 1 ? "" : "s"} so far. The same money in an S&amp;P 500 index fund is the yardstick: Buffett says most people should just buy that.` },
+  pf2: { file: "results/dca.json", title: "Keep-buying portfolio", tag: (pf) => `$${pf.daily_dollars} a day into everything we own`,
+    blurb: (pf, days) => `This one never stops buying a stock once it's been picked. Every trading day since ${nice(pf.start)} it spends $${pf.daily_dollars}: when the screen finds stocks we've never owned, half goes to those new stocks and half is spread over everything we already own; when nothing is new, it's all spread evenly over what we own. ${days} buying day${days === 1 ? "" : "s"} so far, with the same money going into the S&amp;P 500 to compare.` },
+};
+async function showPortfolio(id) {
+  const cfg = PORTFOLIOS[id];
+  let pf; try { pf = await getJSON(cfg.file); } catch { return; }
   const h = pf.history[pf.history.length - 1]; if (!h) return;
   const gain = h.value - h.invested, bgain = h.bench_value - h.invested;
   const days = new Set(pf.buys.map((b) => b.date)).size;
-  const el = $("#pf");
-  el.innerHTML = `<h2>Pretend portfolio <span class="count">$${pf.dollars_per_pick} per pick, every day</span></h2>
-    <p class="meta">What if you put $${pf.dollars_per_pick} into every pick each trading day since ${nice(pf.start)}? ${days} buying day${days === 1 ? "" : "s"} so far. The same money in an S&amp;P 500 index fund is the yardstick: Buffett says most people should just buy that.</p>
+  const el = $("#" + id);
+  el.innerHTML = `<h2>${cfg.title} <span class="count">${cfg.tag(pf)}</span></h2>
+    <p class="meta">${cfg.blurb(pf, days)}</p>
     <div class="stats">
       <div class="stat"><span>Money put in</span><b>${usd(h.invested)}</b><small>${pf.buys.length} buys</small></div>
       <div class="stat"><span>Worth now</span><b>${usd(h.value)}</b><small>as of ${short(h.date)} close</small></div>
@@ -245,7 +253,7 @@ async function showPortfolio() {
     draw(); let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(draw, 150); });
   }
 }
-showPortfolio();
+showPortfolio("pf"); showPortfolio("pf2");
 
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("button[data-copy]"); if (!b) return;

@@ -279,6 +279,11 @@ def main():
     h = pf["history"][-1] if pf["history"] else None
     if h:
         log(f"portfolio: ${h['invested']:,.2f} in, worth ${h['value']:,.2f} (S&P 500 would be ${h['bench_value']:,.2f})")
+    import dca
+    pf2 = dca.update(results, MARKET_DATE.date() if MARKET_DATE is not None else None, RESULTS / "dca.json", log)
+    h = pf2["history"][-1] if pf2["history"] else None
+    if h:
+        log(f"keep-buying portfolio: ${h['invested']:,.2f} in, worth ${h['value']:,.2f} (S&P 500 would be ${h['bench_value']:,.2f})")
 
 
 if __name__ == "__main__":
