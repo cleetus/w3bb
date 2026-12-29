@@ -2135,6 +2135,114 @@
    "price": 37.92,
    "dollars": 10,
    "shares": 0.26371308016877637
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "AMSF",
+   "name": "AMERISAFE, Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 17.78,
+   "dollars": 10,
+   "shares": 0.562429696287964
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "WB",
+   "name": "Weibo Corporation",
+   "screen": "beaten-down-bargains",
+   "price": 5.11,
+   "dollars": 10,
+   "shares": 1.9569471624266144
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Limited",
+   "screen": "beaten-down-bargains",
+   "price": 83.26,
+   "dollars": 10,
+   "shares": 0.12010569300984866
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "FINV",
+   "name": "FinVolution Group",
+   "screen": "beaten-down-bargains",
+   "price": 2.88,
+   "dollars": 10,
+   "shares": 3.4722222222222223
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "PLAB",
+   "name": "Photronics, Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 19.86,
+   "dollars": 10,
+   "shares": 0.5035246727089627
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "PIPR",
+   "name": "Piper Sandler Companies",
+   "screen": "beaten-down-bargains",
+   "price": 54.59,
+   "dollars": 10,
+   "shares": 0.1831837332844843
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "MOMO",
+   "name": "Hello Group Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 4.05,
+   "dollars": 10,
+   "shares": 2.469135802469136
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "LOPE",
+   "name": "Grand Canyon Education, Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 111.47,
+   "dollars": 10,
+   "shares": 0.08971023593792052
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "VIPS",
+   "name": "Vipshop Holdings Limited",
+   "screen": "beaten-down-bargains",
+   "price": 11.65,
+   "dollars": 10,
+   "shares": 0.8583690987124464
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "JEF",
+   "name": "Jefferies Financial Group Inc.",
+   "screen": "beaten-down-bargains",
+   "price": 41.16,
+   "dollars": 10,
+   "shares": 0.24295432458697766
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "DECK",
+   "name": "Deckers Outdoor Corporation",
+   "screen": "beaten-down-bargains",
+   "price": 74.92,
+   "dollars": 10,
+   "shares": 0.13347570742124934
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "BLBD",
+   "name": "Blue Bird Corporation",
+   "screen": "beaten-down-bargains",
+   "price": 37.4,
+   "dollars": 10,
+   "shares": 0.26737967914438504
   }
  ],
  "bench_buys": [
@@ -2291,6 +2399,13 @@
    "price": 740.23,
    "dollars": 110,
    "shares": 0.14860246531806587
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "SPY",
+   "price": 738.58,
+   "dollars": 120,
+   "shares": 0.16247393271324145
   }
  ],
  "history": [
@@ -2413,157 +2528,163 @@
    "invested": 2370,
    "value": 2406.36,
    "bench_value": 2438.19
+  },
+  {
+   "date": "2026-12-28",
+   "invested": 2490,
+   "value": 2490.38,
+   "bench_value": 2552.76
   }
  ],
  "holdings": [
   {
-   "ticker": "FINV",
-   "name": "FinVolution Group",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 230.11,
+   "ticker": "LOPE",
+   "name": "Grand Canyon Education, Inc.",
+   "buys": 23,
+   "invested": 230.0,
+   "value": 231.28,
    "first_bought": "2026-11-23",
-   "price": 3.03,
-   "gain_pct": 4.6
+   "price": 111.47,
+   "gain_pct": 0.6
   },
   {
    "ticker": "WB",
    "name": "Weibo Corporation",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 229.97,
+   "buys": 23,
+   "invested": 230.0,
+   "value": 230.48,
    "first_bought": "2026-11-23",
-   "price": 5.33,
-   "gain_pct": 4.5
+   "price": 5.11,
+   "gain_pct": 0.2
   },
   {
    "ticker": "MOMO",
    "name": "Hello Group Inc.",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 226.97,
+   "buys": 23,
+   "invested": 230.0,
+   "value": 230.44,
    "first_bought": "2026-11-23",
-   "price": 4.17,
-   "gain_pct": 3.2
+   "price": 4.05,
+   "gain_pct": 0.2
   },
   {
-   "ticker": "LOPE",
-   "name": "Grand Canyon Education, Inc.",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 222.79,
+   "ticker": "FINV",
+   "name": "FinVolution Group",
+   "buys": 23,
+   "invested": 230.0,
+   "value": 228.72,
    "first_bought": "2026-11-23",
-   "price": 112.23,
-   "gain_pct": 1.3
+   "price": 2.88,
+   "gain_pct": -0.6
   },
   {
    "ticker": "BABA",
    "name": "Alibaba Group Holding Limited",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 218.63,
+   "buys": 23,
+   "invested": 230.0,
+   "value": 223.42,
    "first_bought": "2026-11-23",
-   "price": 85.29,
-   "gain_pct": -0.6
+   "price": 83.26,
+   "gain_pct": -2.9
   },
   {
    "ticker": "VIPS",
    "name": "Vipshop Holdings Limited",
-   "buys": 22,
-   "invested": 220.0,
-   "value": 212.86,
+   "buys": 23,
+   "invested": 230.0,
+   "value": 220.15,
    "first_bought": "2026-11-23",
-   "price": 11.8,
-   "gain_pct": -3.2
+   "price": 11.65,
+   "gain_pct": -4.3
   },
   {
    "ticker": "AMSF",
    "name": "AMERISAFE, Inc.",
-   "buys": 20,
-   "invested": 200.0,
-   "value": 200.74,
+   "buys": 21,
+   "invested": 210.0,
+   "value": 210.63,
    "first_bought": "2026-11-23",
-   "price": 17.79,
-   "gain_pct": 0.4
+   "price": 17.78,
+   "gain_pct": 0.3
   },
   {
    "ticker": "JEF",
    "name": "Jefferies Financial Group Inc.",
-   "buys": 17,
-   "invested": 170.0,
-   "value": 172.18,
+   "buys": 18,
+   "invested": 180.0,
+   "value": 182.3,
    "first_bought": "2026-11-25",
-   "price": 41.13,
+   "price": 41.16,
    "gain_pct": 1.3
   },
   {
    "ticker": "PIPR",
    "name": "Piper Sandler Companies",
-   "buys": 14,
-   "invested": 140.0,
-   "value": 136.61,
+   "buys": 15,
+   "invested": 150.0,
+   "value": 145.64,
    "first_bought": "2026-12-07",
-   "price": 54.98,
-   "gain_pct": -2.4
+   "price": 54.59,
+   "gain_pct": -2.9
   },
   {
    "ticker": "PLAB",
    "name": "Photronics, Inc.",
-   "buys": 11,
-   "invested": 110.0,
-   "value": 107.83,
+   "buys": 12,
+   "invested": 120.0,
+   "value": 122.59,
    "first_bought": "2026-12-10",
-   "price": 19.02,
-   "gain_pct": -2.0
+   "price": 19.86,
+   "gain_pct": 2.2
   },
   {
    "ticker": "BLBD",
    "name": "Blue Bird Corporation",
+   "buys": 10,
+   "invested": 100.0,
+   "value": 100.06,
+   "first_bought": "2026-12-14",
+   "price": 37.4,
+   "gain_pct": 0.1
+  },
+  {
+   "ticker": "DECK",
+   "name": "Deckers Outdoor Corporation",
    "buys": 9,
    "invested": 90.0,
-   "value": 91.31,
-   "first_bought": "2026-12-14",
-   "price": 37.92,
-   "gain_pct": 1.5
+   "value": 89.74,
+   "first_bought": "2026-12-08",
+   "price": 74.92,
+   "gain_pct": -0.3
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
    "buys": 8,
    "invested": 80.0,
-   "value": 89.3,
+   "value": 89.32,
    "first_bought": "2026-12-07",
-   "price": 141.83,
+   "price": 141.85,
    "gain_pct": 11.6
-  },
-  {
-   "ticker": "DECK",
-   "name": "Deckers Outdoor Corporation",
-   "buys": 8,
-   "invested": 80.0,
-   "value": 81.28,
-   "first_bought": "2026-12-08",
-   "price": 76.37,
-   "gain_pct": 1.6
   },
   {
    "ticker": "OLED",
    "name": "UNIVERSAL DISPLAY CORPORATION",
    "buys": 6,
    "invested": 60.0,
-   "value": 62.39,
+   "value": 63.15,
    "first_bought": "2026-12-10",
-   "price": 75.89,
-   "gain_pct": 4.0
+   "price": 76.81,
+   "gain_pct": 5.2
   },
   {
    "ticker": "SF",
    "name": "Stifel Financial Corp.",
    "buys": 4,
    "invested": 40.0,
-   "value": 41.39,
+   "value": 41.38,
    "first_bought": "2026-12-10",
-   "price": 64.98,
+   "price": 64.97,
    "gain_pct": 3.5
   },
   {
@@ -2571,61 +2692,61 @@
    "name": "NetEase, Inc.",
    "buys": 2,
    "invested": 20.0,
-   "value": 21.89,
+   "value": 21.59,
    "first_bought": "2026-11-24",
-   "price": 112.54,
-   "gain_pct": 9.4
+   "price": 111.0,
+   "gain_pct": 7.9
   },
   {
    "ticker": "DAKT",
    "name": "Daktronics, Inc.",
    "buys": 2,
    "invested": 20.0,
-   "value": 20.11,
+   "value": 19.67,
    "first_bought": "2026-12-10",
-   "price": 14.37,
-   "gain_pct": 0.5
+   "price": 14.06,
+   "gain_pct": -1.6
   },
   {
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
    "buys": 1,
    "invested": 10.0,
-   "value": 11.43,
+   "value": 11.33,
    "first_bought": "2026-11-24",
-   "price": 292.81,
-   "gain_pct": 14.3
+   "price": 290.32,
+   "gain_pct": 13.3
   },
   {
    "ticker": "IESC",
    "name": "IES Holdings, Inc.",
    "buys": 1,
    "invested": 10.0,
-   "value": 10.12,
+   "value": 9.97,
    "first_bought": "2026-12-11",
-   "price": 178.02,
-   "gain_pct": 1.2
+   "price": 175.27,
+   "gain_pct": -0.3
   },
   {
    "ticker": "ISBA",
    "name": "Isabella Bank Corporation",
    "buys": 1,
    "invested": 10.0,
-   "value": 9.42,
+   "value": 9.37,
    "first_bought": "2026-12-10",
-   "price": 33.34,
-   "gain_pct": -5.8
+   "price": 33.15,
+   "gain_pct": -6.3
   },
   {
    "ticker": "LEN",
    "name": "Lennar Corporation",
    "buys": 1,
    "invested": 10.0,
-   "value": 9.03,
+   "value": 9.15,
    "first_bought": "2026-12-16",
-   "price": 63.16,
-   "gain_pct": -9.7
+   "price": 63.96,
+   "gain_pct": -8.5
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-28"
 }
